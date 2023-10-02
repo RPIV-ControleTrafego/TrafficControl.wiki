@@ -6,6 +6,8 @@
 
 * [1.2 Escopo](https://github.com/ARTHUR9011/Documentation-RP4/wiki/Escopo)
 
+* [1.3 Escopo](https://github.com/RPIV-ControleTrafego/TrafficControl/wiki/Requisitos)
+
 [**2. Requisitos**]
 
 * [2.1 MoSCoW](https://github.com/ARTHUR9011/Documentation-RP4/wiki/MoSCoW)
