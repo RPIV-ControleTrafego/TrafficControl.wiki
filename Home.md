@@ -10,7 +10,10 @@
 
 * [2.1 Funcionais e não funcionais](https://github.com/RPIV-ControleTrafego/TrafficControl/wiki/Requisitos)
 
-* [2.1 MoSCoW](https://github.com/ARTHUR9011/Documentation-RP4/wiki/MoSCoW)
+* [2.2 Priorização]()
+
+* [2.3 MoSCoW](https://github.com/ARTHUR9011/Documentation-RP4/wiki/MoSCoW)
+
 
 * [**3. Diagramas**]
 
