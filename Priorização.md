@@ -12,7 +12,7 @@
 | RF10                | Controle da direção erratica | 4 |
 | RF11                | Multa por paradas sobre a faixa | 4 |
 
-| Código do Requisito | Nome do Requisito | Prioridade (0-5) |
+| Código do Requisito | Nome do Requisito | Prioridade (1-4) |
 |---------------------|-------------------|------------------|
 | RNF01               | Escalabilidade | 3 |
 | RNF02               | Desempenho | 1 |
