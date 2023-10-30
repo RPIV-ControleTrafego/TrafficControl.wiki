@@ -2,16 +2,17 @@
 | Código do Requisito | Nome do Requisito | Descrição do Requisito |
 |---------------------|-------------------|------------------------|
 | RF01                | Recebimento de Dados das Câmeras | O sistema deve ser capaz de receber de forma contínua dados provenientes das câmeras de monitoramento distribuídas pela cidade, por meio do Apache Kafka. |
-| RF02                | Modularização em Serviços | O sistema deve ser dividido em três serviços distintos: Acidentes, Trânsito e Infração, cada um com funções e responsabilidades bem definidas. |
+| RF02                | Detecção de Infrações | O serviço de Infrações deve ser capaz de detectar automaticamente acidentes de trânsito com base nas informações recebidas do Kafka. |
 | RF03                | Detecção de Acidentes | O serviço de Acidentes deve ser capaz de detectar automaticamente acidentes de trânsito com base nas informações recebidas do Kafka. |
-| RF04                | Registro de Detalhes de Acidentes | O serviço de Acidentes deve registrar detalhes completos dos acidentes, incluindo data, hora, local, motivo e descrição. |
-| RF05                | Monitoramento do Tráfego | O serviço de Trânsito deve monitorar continuamente o fluxo de tráfego nas vias. |
-| RF06                | Registro de Infrações de Trânsito | O serviço de Trânsito deve registrar infrações de trânsito, gerar multas automaticamente e atribuir multa aos dados do motorista. |
-| RF07                | Recebimento de Dados de Infrações | O serviço de Infração deve receber e processar dados relacionados a infrações de trânsito provenientes do Apache Kafka. |
-| RF08                | Registro de Infrações para Análise Estatística | O serviço de Infração deve registrar todas as infrações para fins de análise estatística e monitoramento. |
-| RF09                | Comunicação entre Serviços | Os três serviços (Acidentes, Trânsito e Infração) devem ser capazes de se comunicar de maneira eficaz e confiável através do Apache Kafka, compartilhando informações relevantes conforme necessário. |
-| RF10                | Manutenção de Registros de Ocorrências | O sistema deve manter registros detalhados de todas as ocorrências, incluindo acidentes, infrações de trânsito e multas. |
-| RF11                | Geração de Relatórios Estatísticos | O sistema deve ser capaz de gerar relatórios estatísticos sobre o tráfego, acidentes e infrações para análise e melhoria contínua do trânsito. |
+| RF04                | Login de usuários | O sistema deve possibilitar login e criação de contas para os usuários. |
+| RF05                | Usuarios com papéis diferentes | O sistema deve possibilitar que diferentes papeis sejam atribuidos aos usuarios. Os papeis devem ser o de Policial, Bombeiro e Administrador. |
+| RF06                | Gráficos com os  registros | O sistema deve apresentar gráficos com relevância para cada tipo de usuário. |
+| RF07                | Gerenciar usuários | O administrador do sistema deve ser capaz de gerenciar os usuários já criados podendo editar seu papel e excluir sua conta.  |
+| RF08                | Emitir multas | O sistema deve registar as multas que acontencem em decorrência das infrações. |
+| RF09                | Controle dos semáforos | O sistema deve controlar os semáforos da cidade para controlar o transito das vias com mais movimento para as com menos fluxo.  |
+| RF10                | Visualizar multas |  Os usuários devem poder pesquisar e visualizar as multas que foram geradas pelo sistema.   |
+| RF11                | Multa por paradas sobre a faixa |  O sistema deve gerar multas ao detectar um veículo parado sobre uma faixa de pedestre.   |
+| RF12                | Controle da direção errática |  O sistema deve detectar motoristas com dirigindo de forma errática e acionar as autoridades competentes.  |
 
 # Requisitos não Funcionais:
 
