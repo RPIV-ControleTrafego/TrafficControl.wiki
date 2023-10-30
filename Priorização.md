@@ -6,11 +6,12 @@
 | RF04                | Login de usuários | 1 |
 | RF05                | Usuarios com papeis diferentes | 2 |
 | RF06                | Grafícos com os  registros | 2 |
-| RF07                | Emitir multas | 2 |
-| RF08                | Controle dos semáforors | 3 |
-| RF09                | Visualizar multas | 3 |
-| RF10                | Controle da direção erratica | 4 |
+| RF07                | Gerenciar usuários | 2 |
+| RF08                | Emitir multas | 2 |
+| RF09                | Controle dos semáforors | 3 |
+| RF10                | Visualizar multas | 3 |
 | RF11                | Multa por paradas sobre a faixa | 4 |
+| RF12                | Controle da direção erratica | 4 |
 
 | Código do Requisito | Nome do Requisito | Prioridade (1-4) |
 |---------------------|-------------------|------------------|
