@@ -12,7 +12,9 @@
 
 * [2.2 Priorização](https://github.com/RPIV-ControleTrafego/TrafficControl/wiki/Priorização)
 
-* [2.3 MoSCoW](https://github.com/ARTHUR9011/Documentation-RP4/wiki/MoSCoW)
+* [2.3 Situação dos requisitos]()
+
+* [2.4 MoSCoW](https://github.com/ARTHUR9011/Documentation-RP4/wiki/MoSCoW)
 
 
 * [**3. Diagramas**]
