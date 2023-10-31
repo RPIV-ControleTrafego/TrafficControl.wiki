@@ -10,7 +10,7 @@
 | RF08                | Gerenciar usuários | Em produção |
 | RF09                | Emitir multas (Micro-serviço) | Em produção |
 | RF10                | Controle dos semáforors | Não aplicado |
-| RF11                | Visualizar multas | Concluído |
+| RF11                | Visualizar poluição | Não iniciado |
 | RF12                | Sistema de calculo de poluição | Em produção |
 | RF13                | Multa por paradas sobre a faixa | Não será aplicado |
 | RF14                | Controle da direção errática | Não será aplicado |
