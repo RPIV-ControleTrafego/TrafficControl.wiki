@@ -11,7 +11,7 @@
 | RF09                | Controle dos semáforors | 3 |
 | RF10                | Visualizar multas | 3 |
 | RF11                | Multa por paradas sobre a faixa | 4 |
-| RF12                | Controle da direção erratica | 4 |
+| RF12                | Controle da direção errática | 4 |
 
 | Código do Requisito | Nome do Requisito | Prioridade (1-4) |
 |---------------------|-------------------|------------------|
