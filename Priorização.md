@@ -11,6 +11,7 @@
 | RF09                | Emitir multas | 2 |
 | RF10                | Controle dos semáforors | 3 |
 | RF11                | Visualizar multas | 3 |
+| RF12                | Sistema de calculo de poluição | 3 |
 | RF12                | Multa por paradas sobre a faixa | 4 |
 | RF13                | Controle da direção errática | 4 |
 
