@@ -11,9 +11,9 @@
 | RF08                | Gerenciar usuários | O administrador do sistema deve ser capaz de gerenciar os usuários já criados podendo editar seu papel e excluir sua conta.  |
 | RF09                | Emitir multas | O sistema deve registar as multas que acontencem em decorrência das infrações. |
 | RF10                | Controle dos semáforos | O sistema deve controlar os semáforos da cidade para controlar o transito das vias com mais movimento para as com menos fluxo.  |
-| RF11                | Visualizar multas |  Os usuários devem poder pesquisar e visualizar as multas que foram geradas pelo sistema.   |
+| RF11                | Visualizar poluição |  Os usuários devem poder visualizar a poluição que foi geradas pelo pelos veículos.   |
 | RF12                | Sistema de calculo de poluição | Sistema que calcula a poluição gerada pelos veículos que passam pela via |
-| RF13                | Multa por paradas sobre a faixa |  O sistema deve gerar multas ao detectar um veículo parado sobre uma faixa de pedestre.   |
+| RF13                | Multa por paradas sobre a faixa |  O sistema deve gerar multas ao detectar um veículo parado sobre uma faixa de pedestre. |
 | RF14                | Controle da direção errática |  O sistema deve detectar motoristas com dirigindo de forma errática e acionar as autoridades competentes.  |
 
 # Requisitos não Funcionais:
