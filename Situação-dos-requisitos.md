@@ -11,5 +11,6 @@
 | RF09                | Emitir multas (Micro-serviço) | Em produção |
 | RF10                | Controle dos semáforors | Não aplicado |
 | RF11                | Visualizar multas | Concluído |
-| RF12                | Multa por paradas sobre a faixa | Não será aplicado |
-| RF13                | Controle da direção errática | Não será aplicado |
+| RF12                | Sistema de calculo de poluição | Em produção |
+| RF13                | Multa por paradas sobre a faixa | Não será aplicado |
+| RF14                | Controle da direção errática | Não será aplicado |
