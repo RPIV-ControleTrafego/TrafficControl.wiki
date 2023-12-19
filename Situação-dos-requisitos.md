@@ -4,13 +4,14 @@
 | RF02                | Detecção de Infrações | Concluído |
 | RF03                | Detecção de Acidentes | Concluído |
 | RF04                | Login de usuários | Concluído |
-| RF05                | Verificação multas (Usuário) | Não iniciado |
-| RF06                | Usuarios com papeis diferentes | Em produção |
-| RF07                | Grafícos com os  registros | Concluído |
-| RF08                | Gerenciar usuários | Em produção |
-| RF09                | Emitir multas (Micro-serviço) | Em produção |
-| RF10                | Controle dos semáforors | Não aplicado |
-| RF11                | Visualizar poluição | Não iniciado |
-| RF12                | Sistema de calculo de poluição | Em produção |
-| RF13                | Multa por paradas sobre a faixa | Não será aplicado |
-| RF14                | Controle da direção errática | Não será aplicado |
+| RF05                | Emitir multas (micro serviço) | Concluído |
+| RF06                | Notificar Usuários | Concluído |
+| RF07                | Verificação multas (Usuário) | Concluído |
+| RF08                | Usuários com papeis diferentes | Concluído |
+| RF09                | Gráficos com os  registros | Concluído |
+| RF10                | Gerenciar usuários | Concluído |
+| RF11                | Controle dos semáforos | Não será aplicado |
+| RF12                | Visualizar poluição | Concluído |
+| RF13                | Sistema de calculo de poluição | Concluído |
+| RF14                | Multa por paradas sobre a faixa | Não será aplicado |
+| RF15                | Controle da direção errática | Não será aplicado |
